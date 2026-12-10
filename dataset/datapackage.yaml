@@ -192,8 +192,8 @@ resources:
     encoding: utf-8-sig
     format: csv
     hashing: md5
-    name: atualizacao_beneficiário_direito_saúde_novembro_2026
-    path: data/atualizacao_beneficiário_direito_saúde_novembro_2026.csv
+    name: atualizacao_beneficiário_direito_saúde_dezembro_2026
+    path: data/atualizacao_beneficiário_direito_saúde_dezembro_2026.csv
     profile: tabular-data-resource
     schema:
       fields:
